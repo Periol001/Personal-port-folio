@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paul Conteh - Software Engineer & Data Analyst</title>
+    <meta name="description" content="Personal portfolio of Paul Conteh, a Software Engineering and Data Analysis student at Nankai University.">
+    <meta name="keywords" content="Paul Conteh, Software Engineer, Data Analyst, Portfolio, Nankai University">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <div class="container">
+                <div class="logo">PC</div>
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-wrapper">
+                <div class="hero-content animate-on-scroll">
+                    <h1>Hi, I'm <span class="highlight">Paul Conteh</span></h1>
+                    <h2>Software Engineer & Data Analyst</h2>
+                    <p>Master's Student at Nankai University</p>
+                    <div class="cta-buttons">
+                        <a href="#contact" class="btn">Get In Touch</a>
+                        <a href="#projects" class="btn btn-outline">View My Work</a>
+                        <button class="btn btn-cv" id="previewCvBtn">
+                            <i class="fas fa-eye"></i> Preview CV
+                        </button>
+                    </div>
+                    
+                    <!-- CV Preview Modal -->
+                    <div id="cvModal" class="modal">
+                        <div class="modal-content">
+                            <span class="close-modal">&times;</span>
+                            <h3>My CV Preview</h3>
+                            <div class="cv-preview">
+                                <iframe src="images/PAUL CONTEH_2025_cvupdate.pdf" class="cv-iframe"></iframe>
+                            </div>
+                            <div class="modal-actions">
+                                <a href="images/PAUL CONTEH_2025_cvupdate.pdf" download class="btn btn-cv">
+                                    <i class="fas fa-download"></i> Download CV
+                                </a>
+                                <button class="btn btn-outline close-modal-btn">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="images/mr.p2.jpg" alt="Paul Conteh" class="profile-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I am a passionate Software Engineering and Data Analysis graduate student at Nankai University, with a strong foundation in developing robust software solutions and deriving meaningful insights from complex datasets.</p>
+                    <p>My academic journey has equipped me with a unique blend of technical skills and analytical thinking, allowing me to bridge the gap between data and decision-making. I am particularly interested in Artificial Intelligence, Machine Learning, data visualization, and Software Development process.</p>
+                    <div class="education">
+                        <h3>Education</h3>
+                        <div class="education-item">
+                            <h4>MSc in Software Engineering and Data Analysis</h4>
+                            <p>Nankai University | 2023 - Present</p>
+                            <p>Relevant Coursework: Advanced Algorithms, Machine Learning, Big Data Analytics, Software Engineering, Database Systems</p>
+                        </div>
+                        <div class="education-item">
+                            <h4>BSc Hons in Business Information Technology</h4>
+                            <p>University of Sierra Leone | 2018 - 2022</p>
+                            <p>GPA: 3.8/4.0 | Dean's List: All Semesters</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Programming</h3>
+                    <div class="skill" data-percent="90">
+                        <span class="skill-name">Python</span>
+                        <div class="skill-bar">
+                            <div class="skill-level"></div>
+                        </div>
+                    </div>
+                    <div class="skill" data-percent="85">
+                        <span class="skill-name">Visual Basic</span>
+                        <div class="skill-bar">
+                            <div class="skill-level"></div>
+                        </div>
+                    </div>
+                    <div class="skill" data-percent="80">
+                        <span class="skill-name">Java</span>
+                        <div class="skill-bar">
+                            <div class="skill-level"></div>
+                        </div>
+                    </div>
+                    <div class="skill" data-percent="75">
+                        <span class="skill-name">C++</span>
+                        <div class="skill-bar">
+                            <div class="skill-level"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-database"></i> Data Analysis</h3>
+                    <div class="skill" data-percent="85">
+                        <span class="skill-name">SQL</span>
+                        <div class="skill-bar">
+                            <div class="skill-level"></div>
+                        </div>
+                    </div>
+                    <div class="skill" data-percent="90">
+                        <span class="skill-name">Microsoft Excel</span>
+                        <div class="skill-bar">
+                            <div class="skill-level"></div>
+                        </div>
+                    </div>
+                    <div class="skill" data-percent="85">
+                        <span class="skill-name">Power BI</span>
+                        <div class="skill-bar">
+                            <div class="skill-level"></div>
+                        </div>
+                    </div>
+                    <div class="skill" data-percent="75">
+                        <span class="skill-name">R</span>
+                        <div class="skill-bar">
+                            <div class="skill-level"></div>
+                        </div>
+                    </div>
+                    <div class="skill" data-percent="80">
+                        <span class="skill-name">Tableau</span>
+                        <div class="skill-bar">
+                            <div class="skill-level"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-laptop-code"></i> Web Development</h3>
+                    <div class="skill" data-percent="85">
+                        <span class="skill-name">HTML/CSS</span>
+                        <div class="skill-bar">
+                            <div class="skill-level"></div>
+                        </div>
+                    </div>
+                    <div class="skill" data-percent="80">
+                        <span class="skill-name">React</span>
+                        <div class="skill-bar">
+                            <div class="skill-level"></div>
+                        </div>
+                    </div>
+                    <div class="skill" data-percent="80">
+                        <span class="skill-name">Django</span>
+                        <div class="skill-bar">
+                            <div class="skill-level"></div>
+                        </div>
+                    </div>
+                    <div class="skill" data-percent="75">
+                        <span class="skill-name">PHP</span>
+                        <div class="skill-bar">
+                            <div class="skill-level"></div>
+                        </div>
+                    </div>
+                    <div class="skill" data-percent="70">
+                        <span class="skill-name">MongoDB</span>
+                        <div class="skill-bar">
+                            <div class="skill-level"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card animate-on-scroll">
+                    <div class="project-image">
+                        <img src="https://source.unsplash.com/random/600x400/?data,analysis" alt="Data Analysis Project">
+                    </div>
+                    <div class="project-info">
+                        <h3>Predictive Analytics Dashboard</h3>
+                        <p>A web-based dashboard that visualizes predictive analytics results and allows users to interact with machine learning models.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small">View Project</a>
+                            <a href="#" class="btn btn-small btn-outline">Code</a>
+                        </div>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>D3.js</span>
+                            <span>Scikit-learn</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll">
+                    <div class="project-image">
+                        <img src="https://source.unsplash.com/random/600x400/?machine,learning" alt="Machine Learning Project">
+                    </div>
+                    <div class="project-info">
+                        <h3>Image Classification System</h3>
+                        <p>An image classification system using deep learning to identify objects in images with high accuracy.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small">View Project</a>
+                            <a href="#" class="btn btn-small btn-outline">Code</a>
+                        </div>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>TensorFlow</span>
+                            <span>OpenCV</span>
+                            <span>Flask</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll">
+                    <div class="project-image">
+                        <img src="https://source.unsplash.com/random/600x400/?ecommerce,website" alt="E-commerce Project">
+                    </div>
+                    <div class="project-info">
+                        <h3>E-commerce Platform</h3>
+                        <p>A full-stack e-commerce platform with user authentication, product catalog, and payment integration.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small">View Project</a>
+                            <a href="#" class="btn btn-small btn-outline">Code</a>
+                        </div>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>Stripe</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>I'm currently looking for internship and full-time opportunities in software engineering and data analysis. Feel free to reach out if you have any questions or just want to say hi!</p>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p><a href="mailto:contehpaul4@gmail.com" class="contact-link">contehpaul4@gmail.com</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <p><a href="tel:+8613752014330" class="contact-link">+86 137 5201 4330</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Tianjin, China</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Medium"><i class="fab fa-medium"></i></a>
+                    </div>
+                </div>
+                <form id="contact-form" class="contact-form" action="https://formspree.io/f/myzjggke" method="POST">
+                    <div id="form-status" class="form-status"></div>
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn" id="submit-btn">
+                        <span class="btn-text">Send Message</span>
+                        <span class="btn-loading">Sending...</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> Paul Conteh. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="js/script.js"></script>
+    <script src="js/form-handler.js"></script>
+    <script src="js/cv-modal.js"></script>
+</body>
+</html>
